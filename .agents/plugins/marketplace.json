@@ -1,0 +1,20 @@
+{
+  "name": "twitter-fetch-local",
+  "interface": {
+    "displayName": "Twitter Fetch Plugin"
+  },
+  "plugins": [
+    {
+      "name": "twitter-fetch-plugin",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
