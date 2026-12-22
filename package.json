@@ -1,0 +1,28 @@
+{
+  "name": "twitter-fetch-plugin",
+  "version": "0.1.0",
+  "description": "Portable Agent Plugin for fetching X/Twitter data via FxTwitter API v2.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "twitter-fetch-mcp": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./dist/server.js",
+    "test": "node --test test/*.test.mjs",
+    "pretest": "npm run build",
+    "validate": "node ./scripts/validate-plugin.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

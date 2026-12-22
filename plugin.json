@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "twitter-fetch-plugin",
+  "version": "0.1.0",
+  "description": "Fetch X/Twitter posts, threads, conversations, profiles, timelines, articles, media, followers, following, and trends via FxTwitter API v2.",
+  "license": "MIT",
+  "keywords": ["twitter", "x", "fxtwitter", "fxembed", "mcp", "fetch"]
+}
